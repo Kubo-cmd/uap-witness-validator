@@ -12,8 +12,8 @@
     "physical_error_law_supported_under_protocol_v1": true,
     "production_output_supported": false
   },
-  "controlling_statement": "This holdout result is valid only under its own frozen preregistration. Under that protocol, criteria 1–3 passed and criterion 5 failed; the recorded result supports the protocol’s physical-error-law claim but not its production-output claim. Because the frozen design has known Council-method and evidence-control deviations, this result is NOT Council-conformant. No rerun or post-hoc replacement analysis is permitted.",
-  "council_status_statement": "The 6480-world holdout is an authentic execution of frozen protocol v1, but it is non-certifying under the later Council specification. Its Council-level inferential status is UNDETERMINED—not PASS and not retroactive FAIL. No recomputation, reinterpretation, or replacement analysis is authorized.",
+  "controlling_statement": "This holdout result is valid only under its own frozen preregistration. Under that protocol, criteria 1\u20133 passed and criterion 5 failed; the recorded result supports the protocol\u2019s physical-error-law claim but not its production-output claim. Because the frozen design has known Council-method and evidence-control deviations, this result is NOT Council-conformant. No rerun or post-hoc replacement analysis is permitted.",
+  "council_status_statement": "The 6480-world holdout is an authentic execution of frozen protocol v1, but it is non-certifying under the later Council specification. Its Council-level inferential status is UNDETERMINED\u2014not PASS and not retroactive FAIL. No recomputation, reinterpretation, or replacement analysis is authorized.",
   "deviations": [
     {
       "id": "cr2-reference-df",
@@ -23,12 +23,13 @@
     {
       "id": "bootstrap-stratification",
       "frozen_v1_choice": "noise-stratified whole-cell pairs bootstrap",
-      "later_council_requirement": "27 range×frame-count×orientation strata with 20 sampled cells per stratum"
+      "later_council_requirement": "27 range\u00d7frame-count\u00d7orientation strata with 20 sampled cells per stratum"
     },
     {
       "id": "bootstrap-slope-gate",
-      "frozen_v1_choice": "bootstrap slope interval reported but not a success gate",
-      "later_council_requirement": "bootstrap corroboration of both slope conditions"
+      "frozen_v1_choice": "bootstrap slope interval (statistical CI for a slope estimate) reported but not a success gate",
+      "later_council_requirement": "bootstrap corroboration of both slope conditions (statistical significance of slope estimates)",
+      "note": "This refers to statistical bootstrap confidence intervals for slope estimates in the council decision record, not to mathematical slope computation in code."
     },
     {
       "id": "attempt-uniqueness",
