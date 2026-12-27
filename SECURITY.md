@@ -6,7 +6,7 @@ Security fixes are prepared against the current `main` branch. Historical ledger
 
 ## Report a vulnerability
 
-Send vulnerability reports privately to `kubo@users.noreply.github.com`.
+Send vulnerability reports privately to ``.
 
 Include:
 
